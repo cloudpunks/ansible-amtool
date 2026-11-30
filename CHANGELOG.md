@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.13.1](https://github.com/rolehippie/amtool/compare/v2.13.0...v2.13.1) (2026-11-30)
+
+* automated readme update [skip ci] ([ac77768](https://github.com/rolehippie/amtool/commit/ac7776844baeca85a25604b746c7c0c8c56eb62d))
+* automated release update [skip ci] ([e1c01e6](https://github.com/rolehippie/amtool/commit/e1c01e6409c54742b9ec4ee4160fca82c7994436))
+
+### Dependencies
+
+* **mise:** update dependency pipx:ansible-core to v2.22.0 ([#87](https://github.com/rolehippie/amtool/issues/87)) ([327ed8b](https://github.com/rolehippie/amtool/commit/327ed8b0582c1f5a499ef1d72d66d55b6b334c4f))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.4 ([#84](https://github.com/rolehippie/amtool/issues/84)) ([5b9ae1e](https://github.com/rolehippie/amtool/commit/5b9ae1e018aab65aef74dab616bbea8eca96d62e))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#92](https://github.com/rolehippie/amtool/issues/92)) ([6df1274](https://github.com/rolehippie/amtool/commit/6df1274439774df854bfb4f5626ab36d994213c0))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#93](https://github.com/rolehippie/amtool/issues/93)) ([3394970](https://github.com/rolehippie/amtool/commit/3394970a6b0e89192603b79a9009304ec15cf466))
+* **mise:** update dependency pipx:molecule to v26.11.0 ([#89](https://github.com/rolehippie/amtool/issues/89)) ([3cbf5dc](https://github.com/rolehippie/amtool/commit/3cbf5dceeb418bd7f5cb991187b3df952cc7d2d3))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#94](https://github.com/rolehippie/amtool/issues/94)) ([85ed014](https://github.com/rolehippie/amtool/commit/85ed0148b9ccc4e4bd5ee6199c372c8146950141))
+* **mise:** update dependency prek to v0.5.11 ([#90](https://github.com/rolehippie/amtool/issues/90)) ([e1a73a0](https://github.com/rolehippie/amtool/commit/e1a73a0e80155f21f2c50a5d65817819e70c5dfd))
+* **mise:** update dependency prek to v0.5.12 ([#95](https://github.com/rolehippie/amtool/issues/95)) ([ac0cae4](https://github.com/rolehippie/amtool/commit/ac0cae43a6c42a868a41996daf55f9bfe615511b))
+* **patch:** update dependency prometheus/alertmanager to v0.35.1 ([#91](https://github.com/rolehippie/amtool/issues/91)) ([b3ebd67](https://github.com/rolehippie/amtool/commit/b3ebd67afa057b84db660a854d421a748cb6c538))
+
 ## [2.13.0](https://github.com/rolehippie/amtool/compare/v2.12.2...v2.13.0) (2026-11-16)
 
 * automated readme update [skip ci] ([4c9f5b7](https://github.com/rolehippie/amtool/commit/4c9f5b77674990942df0ae1164ede34be7c39251))
