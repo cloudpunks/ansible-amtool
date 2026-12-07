@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.14.0](https://github.com/rolehippie/amtool/compare/v2.13.1...v2.14.0) (2026-12-07)
+
+### Features
+
+* extend arch detection list to all available values ([314a0e2](https://github.com/rolehippie/amtool/commit/314a0e216a27532554845c9658dbc5f8d73a3fe5))
+
+### Dependencies
+
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#96](https://github.com/rolehippie/amtool/issues/96)) ([63c7183](https://github.com/rolehippie/amtool/commit/63c718321492887279fda36295ac47d0349d0e2b))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#98](https://github.com/rolehippie/amtool/issues/98)) ([86095e0](https://github.com/rolehippie/amtool/commit/86095e03ae9524c822997c000c093551645e1461))
+* **mise:** update dependency prek to v0.6.0 ([#97](https://github.com/rolehippie/amtool/issues/97)) ([2db55f6](https://github.com/rolehippie/amtool/commit/2db55f6fddf71aa7d0aea5365ccc4ba728f1a37a))
+* **mise:** update dependency prek to v0.6.1 ([#99](https://github.com/rolehippie/amtool/issues/99)) ([d07023a](https://github.com/rolehippie/amtool/commit/d07023ad8061fb491901f933a3520bf2d9509243))
+
 ## [2.13.1](https://github.com/rolehippie/amtool/compare/v2.13.0...v2.13.1) (2026-11-30)
 
 * automated readme update [skip ci] ([ac77768](https://github.com/rolehippie/amtool/commit/ac7776844baeca85a25604b746c7c0c8c56eb62d))
